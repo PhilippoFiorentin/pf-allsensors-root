@@ -18,4 +18,5 @@ public class UUIDv7Test {
 
         Assertions.assertThat(uuidDateTime).isEqualTo(currentDateTime);
     }
+
 }
