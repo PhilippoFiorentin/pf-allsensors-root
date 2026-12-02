@@ -10,7 +10,7 @@ import java.time.temporal.ChronoUnit;
 public class TSIDTest {
 
     @Test
-    public void shouldGenerateTSID(){
+    void shouldGenerateTSID(){
         TSID tsid = IdGenerator.generateTSID();
 
         Assertions.assertThat(tsid.getInstant())
