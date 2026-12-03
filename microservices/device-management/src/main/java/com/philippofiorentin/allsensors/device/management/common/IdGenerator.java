@@ -1,4 +1,4 @@
-package com.philippofiorentin.allsensors.device.management;
+package com.philippofiorentin.allsensors.device.management.common;
 
 import io.hypersistence.tsid.TSID;
 

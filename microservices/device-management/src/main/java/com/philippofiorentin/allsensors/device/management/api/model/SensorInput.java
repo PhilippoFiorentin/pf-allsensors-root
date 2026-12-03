@@ -1,0 +1,13 @@
+package com.philippofiorentin.allsensors.device.management.api.model;
+
+import lombok.Data;
+
+@Data
+public class SensorInput {
+
+    private String name;
+    private String location;
+    private String ip;
+    private String protocol;
+    private String model;
+}
